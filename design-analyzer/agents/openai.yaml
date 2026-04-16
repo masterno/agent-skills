@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Analyzer"
+  short_description: "Review UI design via Browser MCP screenshots"
+  default_prompt: "Analyze UI design from a live page or screenshot and provide prioritized improvements."

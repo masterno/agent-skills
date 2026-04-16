@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Exploration"
+  short_description: "Find grounded feature opportunities"
+  default_prompt: "Use $feature-exploration to propose realistic feature candidates grounded in this codebase."

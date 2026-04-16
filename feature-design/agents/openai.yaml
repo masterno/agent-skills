@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Design"
+  short_description: "Turn one feature idea into a bounded plan"
+  default_prompt: "Use $feature-design to turn this chosen feature into a bounded implementation-ready design."

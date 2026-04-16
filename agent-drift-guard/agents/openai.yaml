@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Drift Guard"
+  short_description: "Reduce agent drift and complexity creep"
+  default_prompt: "Use $agent-drift-guard to keep this change fail-fast, local, and proportionate."

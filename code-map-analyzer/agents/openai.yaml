@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Map Analyzer"
+  short_description: "Analyze code maps and improve implementation quality"
+  default_prompt: "Analyze the provided code map, identify discrepancies, bugs, and improvement opportunities, and produce a checklist and grade."
